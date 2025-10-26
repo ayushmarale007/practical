@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Internal CSS Example</title>
+
+  <!-- Internal CSS starts here -->
+  <style>
+    body {
+      background-color: #f2f2f2;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      color: #2e8b57;
+      text-align: center;
+    }
+
+    p {
+      color: #333;
+      font-size: 18px;
+      text-align: justify;
+      margin: 20px;
+    }
+
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    #footer {
+      text-align: center;
+      color: gray;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+  <!-- Internal CSS ends here -->
+
+</head>
+<body>
+
+  <h1>Welcome to My Website</h1>
+  <p>This is a simple webpage designed using <span class="highlight">Internal CSS</span>. Internal CSS allows you to keep both HTML and CSS in the same file.</p>
+
+  <div id="footer">© 2025 Ayush Webpage</div>
+
+</body>
+</html>
